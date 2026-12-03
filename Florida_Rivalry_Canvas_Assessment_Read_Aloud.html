@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Florida History Assessment | Spain, France & England</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#243746;background:#edf4f5;line-height:1.5}
+header{padding:28px 20px;text-align:center;color:white;background:linear-gradient(130deg,#174b62,#247d86)}
+header h1{margin:0;font-size:clamp(24px,4vw,36px)}header p{margin:8px auto;max-width:800px}
+main{max-width:950px;margin:auto;padding:20px}.directions,.q{padding:20px;margin:18px 0;border-radius:15px;box-shadow:0 3px 12px #18394b18}
+.directions{background:#fff3d7;border:2px solid #e6c77d}.q{background:white;border-left:7px solid #4c9299}
+.q h2{font-size:19px;margin:0 0 12px}.points{color:#55717a;font-size:13px;font-weight:bold}
+label{display:block;margin:8px 0}select,input[type=text],textarea{width:100%;padding:10px;border:1px solid #aabec4;border-radius:8px;font:inherit;background:#fff}
+textarea{min-height:100px}button{border:0;border-radius:9px;padding:12px 18px;background:#174b62;color:white;font-weight:bold;cursor:pointer;margin:8px 8px 8px 0}button:hover{background:#236e7b}.feedback{font-weight:bold;margin-top:10px}.good{color:#176a3a}.bad{color:#9d3b2d}
+.result{background:#e0f1e8;padding:20px;border-radius:12px;margin:20px 0}.result textarea{min-height:150px}
+</style></head><body>
+<header><h1>Florida History Assessment</h1><p>Lesson 4.04.03 • Spain, France, and England in Florida</p><p>Florida Historian Challenge — 8 questions</p></header>
+<main><section class="directions"><h2>📜 Directions</h2><p>Complete all 8 activity sections. Choose answers, match events to countries, and put events in order. Click <b>Check My Answers</b> to see your score and feedback. Then copy your results into the Canvas assignment text box and submit.</p><p><b>Remember:</b> Some questions ask you to explain your thinking. Use evidence from the lesson.</p></section>
+<section class="directions"><h2>🔊 Read-Aloud Tools</h2>
+<p>Use these buttons to listen to the reading passage or question directions. You can pause, continue, or stop the reading.</p>
+<button type="button" onclick="readPassage()">▶ Read Passage Aloud</button>
+<button type="button" onclick="readQuestions()">▶ Read Questions Aloud</button>
+<button type="button" onclick="pauseSpeech()">⏸ Pause</button>
+<button type="button" onclick="resumeSpeech()">⏯ Continue</button>
+<button type="button" onclick="stopSpeech()">⏹ Stop Reading</button>
+<p id="readStatus" aria-live="polite" class="feedback">Read-aloud is ready. Your browser/device will speak the text.</p></section>
+<section class="directions" id="readingPassage"><h2>📚 Read the Passage Carefully</h2>
+<p>During the early colonial period, Spain, France, and England competed to settle and control Florida. Each European country wanted to gain influence and strengthen its power in the region, but the land was already home to First Peoples, including the Timucua, Calusa, Apalachee, and Tequesta. These Native nations had lived in Florida for thousands of years before European countries began making claims.</p>
+<p>France became involved in Florida when French Huguenots arrived in 1564. Huguenots were French Protestants who faced persecution because of their religious beliefs and hoped to find a place where they could worship freely. They built Fort Caroline near present-day Jacksonville. Spain already claimed Florida, so the French settlement increased tension between the two countries.</p>
+<p>Spain responded by sending Pedro Menendez de Aviles to Florida. In 1565, he founded St. Augustine to strengthen Spain’s claim and protect its interests. That same year, Spanish forces attacked Fort Caroline. Many French settlers were killed during the attack and near Matanzas Inlet. The conflict showed how dangerous the competition for Florida had become.</p>
+<p>England also challenged Spain’s influence. In 1586, English commander Sir Francis Drake attacked and burned St. Augustine. The raid was another example of European nations competing for the same region. Spain wanted to protect its empire, France’s Huguenots sought religious safety, and England wanted to weaken Spain’s power. Throughout these settlements, attacks, and changes in control, the First Peoples were living on their homeland and experiencing the effects of the European rivalry. A historian studying Florida’s early colonial story should remember all three European powers and the Native nations who were here before them.</p></section>
+<form id="quiz">
+\n<section class="q"><span class="points">QUESTION 1 • 1 POINT</span><h2>Which three European powers competed for Florida?</h2>
+<label><input type="radio" name="q1" value="a"> Spain, France, and England</label><label><input type="radio" name="q1" value="b"> Spain, Portugal, and Germany</label><label><input type="radio" name="q1" value="c"> France, Italy, and England</label><div id="f1" class="feedback"></div></section>
+\n<section class="q"><span class="points">QUESTION 2 • 1 POINT</span><h2>What was Fort Caroline?</h2>
+<label><input type="radio" name="q2" value="a"> A Spanish city founded in 1565</label><label><input type="radio" name="q2" value="b"> A French Huguenot settlement near today's Jacksonville</label><label><input type="radio" name="q2" value="c"> An English fort built by Sir Francis Drake</label><div id="f2" class="feedback"></div></section>
+\n<section class="q"><span class="points">QUESTION 3 • 1 POINT</span><h2>Why did French Huguenots come to Florida?</h2>
+<label><input type="radio" name="q3" value="a"> To find religious safety</label><label><input type="radio" name="q3" value="b"> To search for gold in California</label><label><input type="radio" name="q3" value="c"> To help Spain defend St. Augustine</label><div id="f3" class="feedback"></div></section>
+\n<section class="q"><span class="points">QUESTION 4 • 1 POINT</span><h2>Who founded St. Augustine for Spain in 1565?</h2>
+<label><input type="radio" name="q4" value="a"> Sir Francis Drake</label><label><input type="radio" name="q4" value="b"> Juan Ponce de León</label><label><input type="radio" name="q4" value="c"> Pedro Menendez de Aviles</label><div id="f4" class="feedback"></div></section>
+\n<section class="q"><span class="points">QUESTION 5 • 1 POINT</span><h2>What happened to Fort Caroline in 1565?</h2>
+<label><input type="radio" name="q5" value="a"> Menendez attacked it, and many French settlers were killed</label><label><input type="radio" name="q5" value="b"> England peacefully took control</label><label><input type="radio" name="q5" value="c"> It became the capital of Florida</label><div id="f5" class="feedback"></div></section>
+\n<section class="q"><span class="points">QUESTION 6 • 1 POINT</span><h2>Which event is connected to England in 1586?</h2>
+<label><input type="radio" name="q6" value="a"> France built Fort Caroline</label><label><input type="radio" name="q6" value="b"> Sir Francis Drake burned St. Augustine</label><label><input type="radio" name="q6" value="c"> Spain founded St. Augustine</label><div id="f6" class="feedback"></div></section>
+\n<section class="q"><span class="points">QUESTION 7 • MATCHING • 3 POINTS</span><h2>Match each country to the event or motive connected to it.</h2>
+<label>Spain<select name="m1"><option value="">Choose a match</option><option value="fort">Built Fort Caroline for religious refuge</option><option value="staug">Founded St. Augustine in 1565</option><option value="drake">Drake burned St. Augustine in 1586</option></select></label>
+<label>France<select name="m2"><option value="">Choose a match</option><option value="fort">Built Fort Caroline for religious refuge</option><option value="staug">Founded St. Augustine in 1565</option><option value="drake">Drake burned St. Augustine in 1586</option></select></label>
+<label>England<select name="m3"><option value="">Choose a match</option><option value="fort">Built Fort Caroline for religious refuge</option><option value="staug">Founded St. Augustine in 1565</option><option value="drake">Drake burned St. Augustine in 1586</option></select></label><div id="f7" class="feedback"></div></section>
+\n<section class="q"><span class="points">QUESTION 8 • SORTING • 3 POINTS</span><h2>Put these events in chronological order, from earliest to latest.</h2>
+<p>Choose 1 for earliest, 2 for next, and 3 for latest.</p>
+<label>France builds Fort Caroline (1564)<select name="s1"><option value="">Order</option><option>1</option><option>2</option><option>3</option></select></label>
+<label>Spain founds St. Augustine (1565)<select name="s2"><option value="">Order</option><option>1</option><option>2</option><option>3</option></select></label>
+<label>Drake burns St. Augustine (1586)<select name="s3"><option value="">Order</option><option>1</option><option>2</option><option>3</option></select></label><div id="f8" class="feedback"></div></section>
+<div><button type="button" onclick="checkQuiz()">Check My Answers</button><button type="button" onclick="copyResults()">Copy Results for Canvas</button><button type="reset" onclick="setTimeout(()=>{document.getElementById('score').textContent='';},10)">Clear Answers</button></div>
+<div class="result"><h2>📥 Canvas Results Text Box</h2><p>Your score and answer summary will appear here. Copy it, then paste it into the Canvas assignment text box.</p><textarea id="results" placeholder="Click Check My Answers, then Copy Results for Canvas."></textarea><div id="score" class="feedback"></div></div>
+</form></main>
+<script>
+function val(n){let x=document.querySelector('[name="'+n+'"]:checked');return x?x.value:''}
+function checkQuiz(){let score=0,total=10;let keys={q1:'a',q2:'b',q3:'a',q4:'c',q5:'a',q6:'b'};for(let n=1;n<=6;n++){let ok=val('q'+n)===keys['q'+n];if(ok)score++;document.getElementById('f'+n).textContent=ok?'Correct!':'Review the lesson and try again.';document.getElementById('f'+n).className='feedback '+(ok?'good':'bad')}
+let m=document.querySelector('[name=m1]').value==='staug'&&document.querySelector('[name=m2]').value==='fort'&&document.querySelector('[name=m3]').value==='drake';if(m)score+=3;document.getElementById('f7').textContent=m?'All matches correct!':'Check the country-event matches. (3 points)';document.getElementById('f7').className='feedback '+(m?'good':'bad');
+let s=document.querySelector('[name=s1]').value==='1'&&document.querySelector('[name=s2]').value==='2'&&document.querySelector('[name=s3]').value==='3';if(s)score+=3;document.getElementById('f8').textContent=s?'All events are in order!':'Try ordering the dates from 1564 to 1586.';document.getElementById('f8').className='feedback '+(s?'good':'bad');
+document.getElementById('score').textContent='Auto-graded score: '+score+' / 10 points.';
+let summary='Florida History Assessment — Spain, France, and England in Florida\\nAuto-graded score: '+score+' / 10\\nQ1: '+val('q1')+'\\nQ2: '+val('q2')+'\\nQ3: '+val('q3')+'\\nQ4: '+val('q4')+'\\nQ5: '+val('q5')+'\\nQ6: '+val('q6')+'\\nQ7 Spain: '+document.querySelector('[name=m1]').value+', France: '+document.querySelector('[name=m2]').value+', England: '+document.querySelector('[name=m3]').value+'\\nQ8 order: Fort Caroline '+document.querySelector('[name=s1]').value+', St. Augustine '+document.querySelector('[name=s2]').value+', Drake raid '+document.querySelector('[name=s3]').value+'';
+document.getElementById('results').value=summary}
+function copyResults(){let t=document.getElementById('results');if(!t.value)checkQuiz();t.select();try{document.execCommand('copy');document.getElementById('score').textContent+=' Results copied—paste into Canvas.'}catch(e){document.getElementById('score').textContent+=' Select and copy the results text manually.'}}
+function passageText(){
+  return Array.from(document.querySelectorAll('#readingPassage p')).map(p=>p.innerText).join(' ');
+}
+function questionText(){
+  let pieces=[];
+  document.querySelectorAll('#quiz .q h2').forEach((h,i)=>{
+    pieces.push('Question '+(i+1)+'. '+h.innerText);
+    let section=h.closest('.q');
+    section.querySelectorAll('label').forEach(label=>{
+      let text=label.innerText.trim();
+      if(text) pieces.push(text);
+    });
+  });
+  return pieces.join('. ');
+}
+function speakText(text){
+  if(!('speechSynthesis' in window)){document.getElementById('readStatus').textContent='Read aloud is not supported in this browser. Try Chrome or Edge.';return;}
+  window.speechSynthesis.cancel();
+  let utterance=new SpeechSynthesisUtterance(text);
+  utterance.rate=0.9;
+  utterance.onstart=()=>document.getElementById('readStatus').textContent='Reading aloud…';
+  utterance.onend=()=>document.getElementById('readStatus').textContent='Reading finished.';
+  utterance.onerror=()=>document.getElementById('readStatus').textContent='Audio could not start. Check your device audio settings.';
+  window.speechSynthesis.speak(utterance);
+}
+function readPassage(){speakText(passageText());}
+function readQuestions(){speakText(questionText());}
+function pauseSpeech(){if('speechSynthesis' in window){window.speechSynthesis.pause();document.getElementById('readStatus').textContent='Reading paused.';}}
+function resumeSpeech(){if('speechSynthesis' in window){window.speechSynthesis.resume();document.getElementById('readStatus').textContent='Reading continued.';}}
+function stopSpeech(){if('speechSynthesis' in window){window.speechSynthesis.cancel();document.getElementById('readStatus').textContent='Reading stopped.';}}
+</script></body></html>
